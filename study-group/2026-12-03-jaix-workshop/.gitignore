@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Participant-generated work products must never enter the public archive.
+materials/JAIX_1203_실습/작업본/*
+!materials/JAIX_1203_실습/작업본/00_여기에_결과를_저장하세요.txt
