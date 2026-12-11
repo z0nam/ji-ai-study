@@ -34,8 +34,7 @@
 
 - LLM-wiki 강의 (옵시디언 활용) — 외부 강사 초청
 - 자료: [2026-11-20-llm-wiki-obsidian](./2026-11-20-llm-wiki-obsidian) (교육 준비 기록)
-- 참석: 회원 6명 + 강사 1명 (강사: 오동진, 제주AX단 대표)
-- 정산: 동호회 지원금 344,600원 집행 (강사료 200,000원 · 다과비 144,600원), 연간 지원금 잔액 111,400원 — 11/24 결과보고 결재 완료·증빙 제출
+- 참석: 회원 6명 + 외부 강사 1명
 
 ## 2026-11-05 · 노꼬메
 
@@ -55,7 +54,7 @@
   - 배정 예산 40만원 사용 방법 후보
     - [AI 녹음기](https://www.coupang.com/vp/products/7786086645?vendorItemId=88116228517)(약 4.6만원, 초소형·최대 30시간 녹음) — 미니컴퓨터는 예산 부족
     - 모니터 3–4대, HDMI 등 부자재
-    - 강사료: LLM-wiki 강사 섭외 문의 — 오프라인 가능, 2시간 30분 내외, 약 20만원. 11/19(목) 가능 여부 일정 조율 필요
+    - 외부 강사 초청 특강: LLM-wiki 강사 섭외 문의 — 오프라인 가능, 2시간 30분 내외. 11/19(목) 가능 여부 일정 조율 필요
     - 다과(당연), 기타 연구회 기자재
     - 남은 예산 확인 필요 (조남운)
 
@@ -170,8 +169,7 @@
 
 - 『밑바닥부터 시작하는 딥러닝』 2권 마무리 후 다음 방향 정하기
 - 다음 모임: 12/22 17:00 노꼬메 — 4.2.5 네거티브 샘플링 ~ 4장 완료 목표
-- Google Meet: https://meet.google.com/knu-quqk-bte
 - 참고 자료
   - 주텍스트 2권 소스: https://github.com/WegraLee/deep-learning-from-scratch-2
   - 주텍스트 1권: https://github.com/WegraLee/deep-learning-from-scratch (수식·그림 모음 포함, 강의 영상도 공개)
-  - 제주대학교 2025년 2학기 LLM 수업 자료: https://drive.google.com/drive/folders/1Vr_lUEq7UrKRMowyqIdJbM0R0EmP0tL_
+  - 제주대학교 2025년 2학기 LLM 수업 자료 (Google Drive 폴더, 링크는 슬랙 캔버스 원본 참고)
